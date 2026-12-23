@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 340" width="480" height="340">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#b45309"/>
+      <stop offset="100%" stop-color="#fbbf24"/>
+    </linearGradient>
+  </defs>
+  <rect width="480" height="340" fill="url(#g)"/>
+  <circle cx="420" cy="50" r="90" fill="#fff" opacity=".10"/>
+  <circle cx="60" cy="300" r="110" fill="#fff" opacity=".08"/>
+  <path d="M286 164h18a20 20 0 0 1 0 40h-18" fill="none" stroke="#fff" stroke-width="12"/><rect x="166" y="138" width="122" height="122" rx="20" fill="#fff"/><path d="M205 114c0-14 14-14 14-28M235 114c0-14 14-14 14-28" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity=".85"/>
+  <text x="240" y="308" text-anchor="middle" font-family="Inter,Segoe UI,sans-serif" font-size="13" font-weight="700" letter-spacing="2" fill="#fff" opacity=".9">HOME &amp; KITCHEN</text>
+</svg>

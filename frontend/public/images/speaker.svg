@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 340" width="480" height="340">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f766e"/>
+      <stop offset="100%" stop-color="#2dd4bf"/>
+    </linearGradient>
+  </defs>
+  <rect width="480" height="340" fill="url(#g)"/>
+  <circle cx="420" cy="50" r="90" fill="#fff" opacity=".10"/>
+  <circle cx="60" cy="300" r="110" fill="#fff" opacity=".08"/>
+  <rect x="140" y="128" width="200" height="112" rx="24" fill="#fff"/><circle cx="196" cy="184" r="32" fill="#0f172a"/><circle cx="196" cy="184" r="16" fill="#2dd4bf"/><circle cx="284" cy="184" r="32" fill="#0f172a"/><circle cx="284" cy="184" r="16" fill="#2dd4bf"/>
+  <text x="240" y="308" text-anchor="middle" font-family="Inter,Segoe UI,sans-serif" font-size="13" font-weight="700" letter-spacing="2" fill="#fff" opacity=".9">ELECTRONICS</text>
+</svg>

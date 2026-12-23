@@ -1,0 +1,23 @@
+{
+  "name": "shopease-backend",
+  "version": "1.0.0",
+  "description": "ShopEase E-Commerce REST API built with Node.js, Express, and MySQL",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "seed:admin": "node src/scripts/createAdmin.js",
+    "db:init": "node src/scripts/initDb.js"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "mysql2": "^3.11.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  }
+}

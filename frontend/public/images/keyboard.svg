@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 340" width="480" height="340">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#334155"/>
+      <stop offset="100%" stop-color="#64748b"/>
+    </linearGradient>
+  </defs>
+  <rect width="480" height="340" fill="url(#g)"/>
+  <circle cx="420" cy="50" r="90" fill="#fff" opacity=".10"/>
+  <circle cx="60" cy="300" r="110" fill="#fff" opacity=".08"/>
+  <rect x="110" y="135" width="260" height="98" rx="16" fill="#fff"/><g fill="#cbd5e1"><rect x="128" y="152" width="24" height="20" rx="4"/><rect x="160" y="152" width="24" height="20" rx="4"/><rect x="192" y="152" width="24" height="20" rx="4"/><rect x="224" y="152" width="24" height="20" rx="4"/><rect x="256" y="152" width="24" height="20" rx="4"/><rect x="288" y="152" width="24" height="20" rx="4"/><rect x="320" y="152" width="32" height="20" rx="4" fill="#6366f1"/><rect x="128" y="180" width="32" height="20" rx="4"/><rect x="168" y="180" width="144" height="20" rx="4" fill="#818cf8"/><rect x="320" y="180" width="32" height="20" rx="4"/></g>
+  <text x="240" y="308" text-anchor="middle" font-family="Inter,Segoe UI,sans-serif" font-size="13" font-weight="700" letter-spacing="2" fill="#fff" opacity=".9">ELECTRONICS</text>
+</svg>
